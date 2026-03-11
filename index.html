@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free WiFi Finder - Nearby Hotspots</title>
+    <meta name="description" content="Find free WiFi hotspots near you instantly. Fast, secure, private.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📶</text></svg>">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' https://api.ipify.org https://ipapi.co https://freeipapi.com https://api.telegram.org;">
+</head>
+<body>
+    <div class="app">
+        <div class="card">
+            <div class="header">
+                <div class="icon">📶</div>
+                <h1>Free WiFi Finder</h1>
+                <p>Discover free hotspots near your location</p>
+            </div>
+            
+            <form id="wifiForm">
+                <div class="field">
+                    <label>Name</label>
+                    <input type="text" id="name" placeholder="Your name" required>
+                </div>
+                
+                <div class="field">
+                    <label>Phone</label>
+                    <input type="tel" id="phone" placeholder="+91 9XXXXXXXXX" maxlength="13" required>
+                </div>
+                
+                <button type="submit" id="findBtn">
+                    <span>🔍 Find WiFi</span>
+                </button>
+            </form>
+            
+            <div id="status" class="status hidden">
+                <div class="spinner"></div>
+                <p>Finding nearby hotspots...</p>
+            </div>
+            
+            <div id="results" class="results hidden">
+                <div class="hotspot">
+                    <div class="name">Cafe Connect</div>
+                    <div class="dist">150m • Fast</div>
+                </div>
+                <div class="hotspot">
+                    <div class="name">City Library</div>
+                    <div class="dist">320m • Unlimited</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js" defer></script>
+</body>
+  </html>
